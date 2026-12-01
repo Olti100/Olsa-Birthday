@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7f3">
+  <title>Happy Birthday, Olsa!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>✦</span><span>♡</span><span>✧</span></div>
+  <button class="palette-button" id="palette-button" aria-label="Change the birthday colors" title="Change colors">◐ <span>Colors</span></button>
+  <main class="card" id="card">
+    <div class="topline"><span>✦</span> A LITTLE SURPRISE FOR YOU <span>✦</span></div>
+    <div class="progress" aria-label="Birthday surprise progress"><span class="progress-dot active"></span><span class="progress-line"></span><span class="progress-dot"></span><span class="progress-line"></span><span class="progress-dot"></span><span class="progress-line"></span><span class="progress-dot"></span></div>
+
+    <section class="screen active" data-screen="wish">
+      <button class="candle-button" id="candle-button" aria-label="Blow out the birthday candle"><span class="candle-emoji">🕯️</span><span class="flame">✦</span></button>
+      <p class="eyebrow">A DAY ALL ABOUT YOU</p>
+      <h1>Happy Birthday,<br><em>Olsa!</em></h1>
+      <p class="copy">Before the surprises begin, take a breath,<br>make a wish, and keep it close to your heart.</p>
+      <button class="button" id="wish-button">I made a wish <span>✦</span></button>
+      <p class="hint" id="wish-hint">Tap the candle to make its flame dance</p>
+    </section>
+
+    <section class="screen" data-screen="gift">
+      <p class="eyebrow">SOMETHING FROM THE HEART</p>
+      <h2>A present made of memories</h2>
+      <p class="copy">A little collection of moments I’m so glad we share.</p>
+      <button class="gift-button" id="gift-button" aria-label="Open your birthday present"><span class="gift-bow">🎀</span><span class="gift-box">🎁</span><span class="gift-sparkle">✦</span></button>
+      <p class="hint">Tap the present to unwrap your surprise</p>
+    </section>
+
+    <section class="screen" data-screen="memories">
+      <p class="eyebrow">A FEW PIECES OF OUR STORY</p>
+      <h2>My favorite memories <span class="pink">♡</span></h2>
+      <p class="copy">Six little snapshots, and so many reasons I’m glad you’re my sister.</p>
+      <div class="photo-grid" id="photo-grid" aria-label="Photos of us together"></div>
+      <p class="hint">Tap a photo to see it up close</p>
+      <button class="button button-small" id="memory-button">Read your birthday note <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="letter">
+      <div class="hero-icon heart" aria-hidden="true">💌</div>
+      <p class="eyebrow">FROM YOUR BROTHER, WITH LOVE</p>
+      <h2>To my wonderful sister</h2>
+      <div class="letter">
+        <p>Happy birthday, <strong>Olsa!</strong></p>
+        <p>Having you as my sister is one of the best parts of my life. You’ve been there through the everyday moments, the ridiculous laughs, and all the little adventures that somehow become our favorite stories.</p>
+        <p>I hope this next year brings you the same joy, kindness, and warmth that you give to everyone around you. No matter how much time passes or how grown up we get, you’ll always have me cheering you on, making you laugh, and reminding you how loved you are.</p>
+        <p>Here’s to more memories, more adventures, and a year that feels as wonderful as you are. You deserve all of it.</p>
+        <p class="signoff">Love you always,<br><span>Your brother ♡</span></p>
+      </div>
+      <button class="button button-small" id="restart-button">Relive the surprise <span>↻</span></button>
+    </section>
+    <footer>MADE WITH <span>♥</span> JUST FOR YOU</footer>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightbox-close" aria-label="Close photo">×</button><button class="lightbox-arrow previous" id="photo-previous" aria-label="Previous photo">‹</button><figure><img id="lightbox-image" alt="A favorite memory together"><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-arrow next" id="photo-next" aria-label="Next photo">›</button></div>
+  <div class="celebration" id="celebration" aria-hidden="true"></div>
+</body>
+</html>
